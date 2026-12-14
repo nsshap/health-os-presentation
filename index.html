@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Health OS — Презентация</title>
+<title>Health OS</title>
 <style>
   :root {
     --bg: #0a0e1a;
@@ -253,7 +253,7 @@
   /* ── SLIDE 4 — 5 Roles ─────────────────────────────── */
   .roles-grid {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(6, 1fr);
     gap: 14px;
     width: 100%;
     max-width: 1000px;
@@ -620,7 +620,7 @@
 </head>
 <body>
 
-<div class="slide-num" id="slideNum">1 / 9</div>
+<div class="slide-num" id="slideNum">1 / 10</div>
 
 <div class="slides">
 
@@ -628,42 +628,42 @@
   <div class="slide slide-title active" data-index="0">
     <div class="logo">Personal Health System</div>
     <h1>Health OS</h1>
-    <p class="subtitle">Персональная система управления здоровьем на основе Medicine 3.0 — от ежедневного трекинга до 30-летней стратегии.</p>
+    <p class="subtitle">A personal health system: from daily tracking to a 30-year strategy, run by AI agents.</p>
     <div class="tags">
       <span class="tag tag-cyan">Claude Code</span>
+      <span class="tag tag-green">Telegram bot</span>
       <span class="tag tag-blue">Supabase</span>
-      <span class="tag tag-green">Telegram Bot</span>
       <span class="tag tag-orange">Oura Ring</span>
-      <span class="tag tag-purple">Medicine 3.0</span>
+      <span class="tag tag-orange">FreeStyle Libre 3 (CGM)</span>
     </div>
   </div>
 
   <!-- ── SLIDE 2 — What is ─────────────────────────────── -->
   <div class="slide slide-what" data-index="1">
     <div class="slide-header">
-      <div class="kicker">Концепция</div>
-      <h2>Что такое Health OS</h2>
+      <div class="kicker">Concept</div>
+      <h2>What Health OS is</h2>
     </div>
     <div class="cards-2">
       <div class="card accent-cyan">
         <div class="card-icon">🎯</div>
-        <h3>Два слоя</h3>
-        <p><strong style="color:#fff">Стратегический</strong> — долгосрочные риски, биомаркеры, директивы. <strong style="color:#fff">Тактический</strong> — ежедневное выполнение: еда, тренировки, сон.</p>
+        <h3>Two layers</h3>
+        <p><strong style="color:#fff">Strategic</strong>: long-term risks, biomarkers, directives. <strong style="color:#fff">Tactical</strong>: day-to-day execution: food, training, sleep.</p>
       </div>
       <div class="card accent-blue">
         <div class="card-icon">🤖</div>
-        <h3>AI-команда из 5 ролей</h3>
-        <p>Claude Code выступает как CMO, Analyst, Strategist, Coach и Behaviorist — каждый со своей зоной ответственности.</p>
+        <h3>Six AI agents</h3>
+        <p>CMO, Analyst, Strategist, Coach, Behaviorist and Research Scout, each with its own instructions and area of responsibility. They don't call each other directly: they hand off work through shared files.</p>
       </div>
       <div class="card accent-orange">
         <div class="card-icon">📡</div>
-        <h3>Интеграции</h3>
-        <p>Telegram-бот для быстрого ввода, Oura Ring для автоматического трекинга сна, Supabase как единое хранилище.</p>
+        <h3>Data sources</h3>
+        <p>Telegram bot for quick logging, Oura Ring for sleep, HRV and readiness, FreeStyle Libre 3 for continuous glucose, Supabase as the single store.</p>
       </div>
       <div class="card accent-purple">
         <div class="card-icon">📖</div>
-        <h3>Научная база</h3>
-        <p>Peter Attia (Medicine 3.0), Layne Norton, Mike Israetel, Andy Galpin — доказательный подход, а не популярные диеты.</p>
+        <h3>Evidence base</h3>
+        <p>Peter Attia (Outlive), Layne Norton, Mike Israetel, Andy Galpin: evidence over diet trends.</p>
       </div>
     </div>
   </div>
@@ -671,45 +671,45 @@
   <!-- ── SLIDE 3 — Architecture ─────────────────────────── -->
   <div class="slide slide-arch" data-index="2">
     <div class="slide-header">
-      <div class="kicker">Архитектура</div>
-      <h2>Два слоя системы</h2>
+      <div class="kicker">Architecture</div>
+      <h2>Two layers, one contract</h2>
     </div>
     <div class="arch-diagram">
       <div class="arch-layer strategic">
-        <div class="layer-title">Стратегический слой — The Board</div>
+        <div class="layer-title">Strategic layer: The Board</div>
         <div class="layer-roles">
           <div class="role-chip cmo">👔 CMO</div>
           <div class="role-chip analyst">🔬 Analyst</div>
-          <span style="margin-left:auto;font-size:13px;color:var(--muted);align-self:center">Горизонт: 10–30 лет</span>
+          <span style="margin-left:auto;font-size:13px;color:var(--muted);align-self:center">Horizon: 10–30 years</span>
         </div>
       </div>
 
       <div class="arch-arrow">
-        ↓ &nbsp; directives.yaml = ИНТЕРФЕЙС между слоями &nbsp; ↓
+        ↓ &nbsp; the only handoff between layers &nbsp; ↓
       </div>
       <div class="interface-box">
-        <strong>directives.yaml</strong> — машиночитаемый контракт: constraints, priorities, monitoring
+        <strong>directives.yaml</strong>: a machine-readable contract the CMO writes and every tactical role must read first: constraints, priorities, what to monitor
       </div>
       <div class="arch-arrow">↓</div>
 
       <div class="arch-layer tactical">
-        <div class="layer-title">Тактический слой — The Field</div>
+        <div class="layer-title">Tactical layer: The Field</div>
         <div class="layer-roles">
           <div class="role-chip strat">📊 Strategist</div>
           <div class="role-chip coach">💪 Coach</div>
           <div class="role-chip behav">🧠 Behaviorist</div>
-          <span style="margin-left:auto;font-size:13px;color:var(--muted);align-self:center">Горизонт: день / неделя</span>
+          <span style="margin-left:auto;font-size:13px;color:var(--muted);align-self:center">Horizon: day / week</span>
         </div>
       </div>
     </div>
-    <p style="font-size:13px;color:var(--muted);text-align:center">Иерархия: Директивы CMO &gt; Предпочтения пользователя &gt; Дефолтные расчёты</p>
+    <p style="font-size:13px;color:var(--muted);text-align:center">Priority when rules conflict: CMO directives &gt; user preferences &gt; default calculations</p>
   </div>
 
   <!-- ── SLIDE 4 — 5 Roles ─────────────────────────────── -->
   <div class="slide" data-index="3" style="gap:36px">
     <div class="slide-header">
-      <div class="kicker">Роли</div>
-      <h2>5 ролей Claude Code</h2>
+      <div class="kicker">Agents</div>
+      <h2>Six AI agents</h2>
     </div>
     <div class="roles-grid">
       <div class="role-card">
@@ -717,10 +717,10 @@
         <h3>CMO</h3>
         <div class="role-cmd">/health-strategy</div>
         <ul>
-          <li>Оценка 4 Horsemen рисков</li>
-          <li>Анализ биомаркеров</li>
-          <li>Обновление директив</li>
-          <li>Горизонт 10–30 лет</li>
+          <li>Four Horsemen risk review</li>
+          <li>Reads biomarkers and goals</li>
+          <li>Writes the directives</li>
+          <li>Horizon: 10–30 years</li>
         </ul>
       </div>
       <div class="role-card">
@@ -728,10 +728,10 @@
         <h3>Analyst</h3>
         <div class="role-cmd">/health-labs</div>
         <ul>
-          <li>Парсинг анализов</li>
-          <li>Оптимум ≠ норма</li>
+          <li>Parses lab results (text / photo)</li>
+          <li>Optimal ≠ lab normal</li>
           <li>ApoB, HbA1c, Lp(a)…</li>
-          <li>biomarkers.yaml</li>
+          <li>Writes biomarkers.yaml</li>
         </ul>
       </div>
       <div class="role-card">
@@ -739,10 +739,10 @@
         <h3>Strategist</h3>
         <div class="role-cmd">/health-review</div>
         <ul>
-          <li>BMR / TDEE расчёт</li>
-          <li>Недельный compliance</li>
-          <li>strategy.md + program</li>
-          <li>Прогрессия нагрузки</li>
+          <li>BMR / TDEE targets</li>
+          <li>Weekly compliance review</li>
+          <li>Writes strategy + program</li>
+          <li>Training progression</li>
         </ul>
       </div>
       <div class="role-card">
@@ -750,10 +750,10 @@
         <h3>Coach</h3>
         <div class="role-cmd">/health-daily</div>
         <ul>
-          <li>Ежедневный чек-ин</li>
-          <li>Логирование еды</li>
-          <li>Трекинг тренировок</li>
-          <li>Бюджет калорий</li>
+          <li>Morning check-in</li>
+          <li>Food logging</li>
+          <li>Workout tracking</li>
+          <li>Daily calorie budget</li>
         </ul>
       </div>
       <div class="role-card">
@@ -762,80 +762,156 @@
         <div class="role-cmd">/health-crisis</div>
         <ul>
           <li>Zero judgment</li>
-          <li>Срывы и тяга</li>
-          <li>HALT-check</li>
-          <li>Surf the Urge</li>
+          <li>Slips and cravings</li>
+          <li>HALT check</li>
+          <li>Urge surfing</li>
+        </ul>
+      </div>
+      <div class="role-card">
+        <div class="role-emoji">📚</div>
+        <h3>Research Scout</h3>
+        <div class="role-cmd">/research</div>
+        <ul>
+          <li>Scans 8 sources daily</li>
+          <li>Journals, podcasts, blogs</li>
+          <li>Scores relevance 0–10</li>
+          <li>Weekly digest</li>
         </ul>
       </div>
     </div>
   </div>
 
-  <!-- ── SLIDE 5 — Commands ─────────────────────────────── -->
-  <div class="slide" data-index="4" style="gap:36px">
+  <!-- ── SLIDE 5 — How roles work together ─────────────── -->
+  <div class="slide" data-index="4" style="gap:28px">
     <div class="slide-header">
-      <div class="kicker">Slash-команды</div>
-      <h2>Как работать с системой</h2>
+      <div class="kicker">Orchestration</div>
+      <h2>How the agents work together</h2>
+    </div>
+    <div class="interface-box">
+      Agents don't talk to each other directly. Each one reads the files the previous agent wrote and leaves its output for the next one: a <strong>shared-memory (blackboard) pattern</strong>.
     </div>
     <table class="commands-table">
       <thead>
         <tr>
-          <th>Команда</th>
-          <th>Роль</th>
-          <th>Что делает</th>
-          <th>Файлы</th>
+          <th>Agent</th>
+          <th>Reads</th>
+          <th>Writes (hands off)</th>
+          <th>Runs</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="tag tag-purple" style="font-size:11px">Analyst</span></td>
+          <td style="color:var(--muted)">new lab results</td>
+          <td><code style="font-size:11px;color:var(--muted)">biomarkers.yaml</code></td>
+          <td style="color:var(--muted)">after each blood test</td>
+        </tr>
+        <tr>
+          <td><span class="tag tag-blue" style="font-size:11px">CMO</span></td>
+          <td><code style="font-size:11px;color:var(--muted)">biomarkers, goals, profile</code></td>
+          <td><code style="font-size:11px;color:var(--muted)">directives.yaml</code></td>
+          <td style="color:var(--muted)">every ~3 months</td>
+        </tr>
+        <tr>
+          <td><span class="tag tag-green" style="font-size:11px">Strategist</span></td>
+          <td><code style="font-size:11px;color:var(--muted)">directives, profile, week of logs</code></td>
+          <td><code style="font-size:11px;color:var(--muted)">strategy.md, program.yaml</code></td>
+          <td style="color:var(--muted)">weekly</td>
+        </tr>
+        <tr>
+          <td><span class="tag tag-cyan" style="font-size:11px">Coach</span></td>
+          <td><code style="font-size:11px;color:var(--muted)">directives, strategy, program, Oura, CGM</code></td>
+          <td><code style="font-size:11px;color:var(--muted)">daily logs</code></td>
+          <td style="color:var(--muted)">daily, mostly in Telegram</td>
+        </tr>
+        <tr>
+          <td><span class="tag tag-orange" style="font-size:11px">Behaviorist</span></td>
+          <td style="color:var(--muted)">the situation, in the moment</td>
+          <td><code style="font-size:11px;color:var(--muted)">—</code></td>
+          <td style="color:var(--muted)">on demand</td>
+        </tr>
+        <tr>
+          <td><span class="tag tag-purple" style="font-size:11px">Research Scout</span></td>
+          <td style="color:var(--muted)">Nature Aging, Aging Cell, Attia, Huberman…</td>
+          <td><code style="font-size:11px;color:var(--muted)">research_items, weekly digest</code></td>
+          <td style="color:var(--muted)">daily, on a schedule</td>
+        </tr>
+      </tbody>
+    </table>
+    <p style="font-size:13px;color:var(--muted);text-align:center">The loop: labs → Analyst → CMO → Strategist → Coach → daily logs → back to the Strategist next week. In parallel, the Research Scout brings in new findings for the next CMO review.</p>
+  </div>
+
+  <!-- ── SLIDE 6 — Commands ─────────────────────────────── -->
+  <div class="slide" data-index="5" style="gap:36px">
+    <div class="slide-header">
+      <div class="kicker">Two front ends</div>
+      <h2>How you use it</h2>
+    </div>
+    <table class="commands-table">
+      <thead>
+        <tr>
+          <th>Claude Code</th>
+          <th>Telegram</th>
+          <th>Role</th>
+          <th>What it does</th>
         </tr>
       </thead>
       <tbody>
         <tr>
           <td><span class="cmd-name">/health-daily</span></td>
+          <td><span class="cmd-name">/daily</span></td>
           <td><span class="tag tag-cyan" style="font-size:11px">Coach</span></td>
-          <td style="color:var(--muted)">Утренний чек-ин, лог еды и тренировок</td>
-          <td><code style="font-size:11px;color:var(--muted)">logs/{today}.yaml</code></td>
+          <td style="color:var(--muted)">Morning check-in, food and workout log</td>
         </tr>
         <tr>
           <td><span class="cmd-name">/health-review</span></td>
+          <td><span class="cmd-name">/review</span></td>
           <td><span class="tag tag-green" style="font-size:11px">Strategist</span></td>
-          <td style="color:var(--muted)">Недельный compliance, обновление стратегии</td>
-          <td><code style="font-size:11px;color:var(--muted)">strategy.md, program.yaml</code></td>
+          <td style="color:var(--muted)">Weekly compliance, strategy update</td>
         </tr>
         <tr>
           <td><span class="cmd-name">/health-strategy</span></td>
+          <td><span class="cmd-name">/strategy</span></td>
           <td><span class="tag tag-blue" style="font-size:11px">CMO</span></td>
-          <td style="color:var(--muted)">Стратегический review, обновление директив</td>
-          <td><code style="font-size:11px;color:var(--muted)">directives.yaml</code></td>
+          <td style="color:var(--muted)">Strategic review, new directives</td>
         </tr>
         <tr>
           <td><span class="cmd-name">/health-labs</span></td>
+          <td><span class="cmd-name">/labs</span></td>
           <td><span class="tag tag-purple" style="font-size:11px">Analyst</span></td>
-          <td style="color:var(--muted)">Загрузка анализов (текст / фото)</td>
-          <td><code style="font-size:11px;color:var(--muted)">biomarkers.yaml</code></td>
+          <td style="color:var(--muted)">Upload lab results (text / photo)</td>
         </tr>
         <tr>
           <td><span class="cmd-name">/health-crisis</span></td>
+          <td><span class="cmd-name">/crisis</span></td>
           <td><span class="tag tag-orange" style="font-size:11px">Behaviorist</span></td>
-          <td style="color:var(--muted)">Срывы, тяга, пропуски — без осуждения</td>
-          <td><code style="font-size:11px;color:var(--muted)">—</code></td>
+          <td style="color:var(--muted)">Slips, cravings, missed days, without judgment</td>
+        </tr>
+        <tr>
+          <td><span class="cmd-name">—</span></td>
+          <td><span class="cmd-name">/research</span></td>
+          <td><span class="tag tag-purple" style="font-size:11px">Research Scout</span></td>
+          <td style="color:var(--muted)">Stats and manual run; the digest arrives on its own</td>
         </tr>
       </tbody>
     </table>
 
-    <div style="display:flex;gap:20px;font-size:13px;color:var(--muted);align-items:center">
-      <span>Данные хранятся в:</span>
-      <span class="tag tag-cyan">Supabase (логи, рецепты)</span>
-      <span class="tag tag-blue">YAML (стратегия, директивы)</span>
-      <span class="tag tag-green">Telegram Bot</span>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--muted);align-items:center">
+      <span>Same agents, same files:</span>
+      <span class="tag tag-cyan">Claude Code on the laptop: deep reviews</span>
+      <span class="tag tag-green">Telegram bot (GPT-4o): logging on the go, voice notes</span>
     </div>
   </div>
 
-  <!-- ── SLIDE 6 — Data Model ─────────────────────────────── -->
-  <div class="slide" data-index="5" style="gap:36px">
+  <!-- ── SLIDE 7 — Data Model ─────────────────────────────── -->
+  <div class="slide" data-index="6" style="gap:36px">
     <div class="slide-header">
-      <div class="kicker">Данные</div>
-      <h2>Структура файлов и хранения</h2>
+      <div class="kicker">Data</div>
+      <h2>Shared memory: who owns which file</h2>
     </div>
     <div class="files-grid">
       <div class="file-section">
-        <h3 style="color:var(--accent2)">Стратегический слой</h3>
+        <h3 style="color:var(--accent2)">Strategic layer</h3>
         <div class="file-list">
           <div class="file-item">
             <span class="file-name">directives.yaml</span>
@@ -852,11 +928,11 @@
         </div>
       </div>
       <div class="file-section">
-        <h3 style="color:var(--accent)">Тактический слой</h3>
+        <h3 style="color:var(--accent)">Tactical layer</h3>
         <div class="file-list">
           <div class="file-item">
             <span class="file-name">user_profile.yaml</span>
-            <span class="file-owner">Пользователь</span>
+            <span class="file-owner">User</span>
           </div>
           <div class="file-item">
             <span class="file-name">strategy.md</span>
@@ -873,24 +949,28 @@
         </div>
       </div>
       <div class="file-section">
-        <h3 style="color:var(--green)">Supabase (облако)</h3>
+        <h3 style="color:var(--green)">Supabase (cloud)</h3>
         <div class="file-list">
           <div class="file-item">
-            <span class="file-name">recipes</span>
-            <span class="file-owner">Бот + push</span>
+            <span class="file-name">daily_logs</span>
+            <span class="file-owner">Bot + Oura</span>
           </div>
           <div class="file-item">
-            <span class="file-name">daily_logs</span>
-            <span class="file-owner">Бот + Oura</span>
+            <span class="file-name">recipes</span>
+            <span class="file-owner">Bot + push</span>
           </div>
           <div class="file-item">
             <span class="file-name">oura_data</span>
-            <span class="file-owner">oura_sync.py</span>
+            <span class="file-owner">Oura sync</span>
+          </div>
+          <div class="file-item">
+            <span class="file-name">glucose_readings</span>
+            <span class="file-owner">Libre sync</span>
           </div>
         </div>
       </div>
       <div class="file-section">
-        <h3 style="color:var(--accent3)">Скрипты</h3>
+        <h3 style="color:var(--accent3)">Sync scripts</h3>
         <div class="file-list">
           <div class="file-item">
             <span class="file-name">migrate_to_supabase.py</span>
@@ -902,149 +982,135 @@
           </div>
           <div class="file-item">
             <span class="file-name">oura_sync.py</span>
-            <span class="file-owner">cron</span>
+            <span class="file-owner">daily</span>
           </div>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- ── SLIDE 7 — Tech Stack ─────────────────────────────── -->
-  <div class="slide" data-index="6" style="gap:36px">
+  <!-- ── SLIDE 8 — Tech Stack ─────────────────────────────── -->
+  <div class="slide" data-index="7" style="gap:36px">
     <div class="slide-header">
-      <div class="kicker">Технологии</div>
-      <h2>Стек проекта</h2>
+      <div class="kicker">Technology</div>
+      <h2>Stack</h2>
     </div>
     <div class="stack-grid">
       <div class="stack-card">
         <div class="stack-icon" style="background:rgba(0,212,170,.15)">🤖</div>
         <h3>Claude Code</h3>
-        <p>AI-агент выступает как команда из 5 специалистов через slash-команды</p>
+        <p>Runs the agents on the laptop through slash commands</p>
+      </div>
+      <div class="stack-card">
+        <div class="stack-icon" style="background:rgba(34,197,94,.15)">✈️</div>
+        <h3>Telegram bot</h3>
+        <p>Python + GPT-4o: the same agents in chat, food logging by text or voice</p>
       </div>
       <div class="stack-card">
         <div class="stack-icon" style="background:rgba(79,142,247,.15)">🗄️</div>
         <h3>Supabase</h3>
-        <p>PostgreSQL как единый источник истины для рецептов, логов и Oura-данных</p>
-      </div>
-      <div class="stack-card">
-        <div class="stack-icon" style="background:rgba(34,197,94,.15)">✈️</div>
-        <h3>Telegram Bot</h3>
-        <p>Python-бот для быстрого ввода данных — еда, тренировки, вес прямо из чата</p>
+        <p>PostgreSQL as the single source of truth for logs, recipes, Oura and glucose data</p>
       </div>
       <div class="stack-card">
         <div class="stack-icon" style="background:rgba(249,115,22,.15)">💍</div>
         <h3>Oura Ring</h3>
-        <p>Автоматический трекинг сна, ЧСС, HRV — синхронизация через oura_sync.py</p>
+        <p>Sleep, heart rate, HRV and readiness, synced daily</p>
       </div>
       <div class="stack-card">
-        <div class="stack-icon" style="background:rgba(168,85,247,.15)">🐍</div>
-        <h3>Python</h3>
-        <p>Бот (python-telegram-bot), скрипты миграции и синхронизации данных</p>
+        <div class="stack-icon" style="background:rgba(168,85,247,.15)">🩸</div>
+        <h3>FreeStyle Libre 3</h3>
+        <p>Continuous glucose every 15 minutes; weekly analysis of meal responses</p>
       </div>
       <div class="stack-card">
         <div class="stack-icon" style="background:rgba(255,255,255,.08)">📦</div>
-        <h3>YAML / JSON</h3>
-        <p>Локальные файлы стратегии — человекочитаемый формат для Claude</p>
+        <h3>YAML / Markdown</h3>
+        <p>Strategy files the user and the model can both read and edit</p>
       </div>
       <div class="stack-card">
         <div class="stack-icon" style="background:rgba(0,212,170,.1)">🚂</div>
         <h3>Railway</h3>
-        <p>Деплой Telegram-бота — railway.toml конфиг в репозитории</p>
+        <p>Hosts the bot; config in railway.toml</p>
       </div>
       <div class="stack-card">
         <div class="stack-icon" style="background:rgba(79,142,247,.1)">⏰</div>
-        <h3>Cron</h3>
-        <p>Ежедневная синхронизация Oura, автообновление данных в Supabase</p>
+        <h3>Scheduled jobs</h3>
+        <p>Daily Oura sync, glucose sync, weekly glucose report and research digest</p>
       </div>
     </div>
   </div>
 
-  <!-- ── SLIDE 8 — Science ─────────────────────────────── -->
-  <div class="slide" data-index="7" style="gap:36px">
+  <!-- ── SLIDE 9 — Science ─────────────────────────────── -->
+  <div class="slide" data-index="8" style="gap:36px">
     <div class="slide-header">
-      <div class="kicker">Научная основа</div>
-      <h2>Medicine 3.0 + тренировочная наука</h2>
+      <div class="kicker">Evidence base</div>
+      <h2>Longevity medicine + training science</h2>
     </div>
     <div class="science-grid">
       <div class="science-block horsemen">
-        <h3><span style="color:var(--red)">☠️</span> Four Horsemen (Attia)</h3>
+        <h3><span style="color:var(--red)">☠️</span> Four Horsemen (Attia, Outlive)</h3>
         <ul>
-          <li>Сердечно-сосудистые: ApoB &lt;60 мг/дл (не &lt;130)</li>
-          <li>Рак: ранний скрининг, минимизация рисков</li>
-          <li>Нейродегенерация: Zone 2, сон, когнитивный резерв</li>
-          <li>Метаболические: HbA1c &lt;5.1%, инсулин &lt;5 мкЕ/мл</li>
+          <li>Cardiovascular: ApoB &lt;60 mg/dL (not &lt;130)</li>
+          <li>Cancer: early screening, risk reduction</li>
+          <li>Neurodegeneration: Zone 2, sleep, cognitive reserve</li>
+          <li>Metabolic: HbA1c &lt;5.1%, fasting insulin &lt;5 µIU/mL</li>
         </ul>
       </div>
       <div class="science-block training">
-        <h3><span style="color:var(--accent)">💪</span> Тренировочная наука</h3>
+        <h3><span style="color:var(--accent)">💪</span> Training science</h3>
         <ul>
           <li>Israetel: MV → MEV → MAV → MRV landmarks</li>
-          <li>Double progression: сначала повторы, потом вес</li>
-          <li>Zone 2: 150–180 мин/неделю, VO2max glideslope</li>
-          <li>На дефиците: MV-MEV, цель — сохранить мышцы</li>
+          <li>Double progression: reps first, then weight</li>
+          <li>Zone 2: 150–180 min/week, VO2max glideslope</li>
+          <li>In a deficit: MV–MEV, the goal is to keep muscle</li>
         </ul>
       </div>
       <div class="science-block nutrition">
-        <h3><span style="color:var(--green)">🥗</span> Питание</h3>
+        <h3><span style="color:var(--green)">🥗</span> Nutrition</h3>
         <ul>
-          <li>Protein first: 1.6–2.2 г/кг, на дефиците ближе к 2.2</li>
-          <li>Дефицит max 25% TDEE, никогда &lt;1500 ккал</li>
-          <li>BMR: Mifflin-St Jeor × TDEE-множитель</li>
-          <li>Один срыв — не катастрофа. Среднее за неделю.</li>
+          <li>Protein first: 1.6–2.2 g/kg, closer to 2.2 in a deficit</li>
+          <li>Deficit max 25% of TDEE, never &lt;1500 kcal</li>
+          <li>BMR: Mifflin-St Jeor × activity multiplier</li>
+          <li>One slip is not a disaster: the weekly average counts</li>
         </ul>
       </div>
       <div class="science-block sleep">
-        <h3><span style="color:var(--purple)">🌙</span> Сон</h3>
+        <h3><span style="color:var(--purple)">🌙</span> Sleep</h3>
         <ul>
-          <li>Регулярность &gt; длительность (±30 мин каждый день)</li>
-          <li>7–8.5 часов; кофеин cutoff за 10 часов до сна</li>
-          <li>Sleep &gt; Diet: сон &lt;6ч → ешь на maintenance</li>
-          <li>18–19°C в спальне, экраны dim за 1 час</li>
+          <li>Regularity &gt; duration (±30 min every day)</li>
+          <li>7–8.5 hours; caffeine cutoff 10 hours before bed</li>
+          <li>Sleep &gt; diet: under 6 h → eat at maintenance</li>
+          <li>18–19°C bedroom, dim screens an hour before bed</li>
         </ul>
       </div>
     </div>
   </div>
 
-  <!-- ── SLIDE 9 — Principles ─────────────────────────────── -->
-  <div class="slide" data-index="8" style="gap:36px">
+  <!-- ── SLIDE 10 — Principles ─────────────────────────────── -->
+  <div class="slide" data-index="9" style="gap:36px">
     <div class="slide-header">
-      <div class="kicker">Философия</div>
-      <h2>Ключевые принципы</h2>
+      <div class="kicker">Philosophy</div>
+      <h2>Key principles</h2>
     </div>
     <div class="principles-list">
       <div class="principle">
         <div class="num">01</div>
         <div class="content">
-          <h4>Backcasting</h4>
-          <p>Планируй от 90 лет назад — что нужно сделать сегодня, чтобы быть функциональным в 90?</p>
+          <h4>One bad day is not failure</h4>
+          <p>Weekly averages matter more than any single day. Consistency beats perfection.</p>
         </div>
       </div>
       <div class="principle">
         <div class="num">02</div>
         <div class="content">
-          <h4>Оптимум ≠ Норма</h4>
-          <p>Лабораторная «норма» — это среднее больной популяции. Система использует оптимальные значения (Attia).</p>
+          <h4>Help, don't scare</h4>
+          <p>Every insight should lead to a next step the person can take, not to anxiety. Risks are explained calmly, together with what to do about them.</p>
         </div>
       </div>
       <div class="principle">
         <div class="num">03</div>
         <div class="content">
-          <h4>Сон — инфраструктура</h4>
-          <p>Без качественного сна не работает ни питание, ни тренировки. Сон выигрывает всегда.</p>
-        </div>
-      </div>
-      <div class="principle">
-        <div class="num">04</div>
-        <div class="content">
-          <h4>Иерархия данных</h4>
-          <p>Директивы CMO > Предпочтения пользователя > Дефолтные расчёты. Никакого самодеятельности Coach-а.</p>
-        </div>
-      </div>
-      <div class="principle">
-        <div class="num">05</div>
-        <div class="content">
-          <h4>Один плохой день — не провал</h4>
-          <p>Средние значения за неделю важнее одного дня. Стабильность побеждает перфекционизм.</p>
+          <h4>Sleep is infrastructure</h4>
+          <p>Without good sleep, neither nutrition nor training works. Sleep always wins.</p>
         </div>
       </div>
     </div>
@@ -1056,7 +1122,7 @@
 <div class="nav">
   <button onclick="go(-1)">←</button>
   <div class="dots" id="dots"></div>
-  <span class="counter" id="counter">1 / 9</span>
+  <span class="counter" id="counter">1 / 10</span>
   <button onclick="go(1)">→</button>
 </div>
 
